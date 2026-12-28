@@ -1,0 +1,10 @@
+// Cloudflare Workers (Static Assets) 自動デプロイ設定
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "koko-basket-kantoku",
+  "compatibility_date": "2026-12-28",
+  "assets": {
+    "directory": "./site",
+    "not_found_handling": "404-page"
+  }
+}
